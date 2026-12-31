@@ -325,6 +325,44 @@
     });
   }
 
+  /* ---------- Auto-Populated Client Logos Marquee ---------- */
+  function initClientLogos() {
+    const containers = document.querySelectorAll("[data-client-logos]");
+    if (!containers.length || !window.LWPortfolioData || !window.LWPortfolioData.clientLogos) return;
+
+    const logos = window.LWPortfolioData.clientLogos;
+    const getSrc = window.LWPortfolioData.getClientLogoSrc;
+
+    containers.forEach((container) => {
+      const track = document.createElement("div");
+      track.className = "clients-track";
+
+      /* Create two identical halves, each repeated 3x so even ultrawide screens never show a gap */
+      for (let half = 0; half < 2; half++) {
+        const group = document.createElement("div");
+        group.className = "clients-group";
+        if (half === 1) group.setAttribute("aria-hidden", "true");
+
+        for (let repeat = 0; repeat < 3; repeat++) {
+          logos.forEach((logo) => {
+            const img = document.createElement("img");
+            img.className = "client-logo";
+            img.src = getSrc(logo.file);
+            img.alt = half === 0 && repeat === 0 ? logo.name : "";
+            img.loading = "eager";
+            img.decoding = "async";
+            group.appendChild(img);
+          });
+        }
+
+        track.appendChild(group);
+      }
+
+      container.innerHTML = "";
+      container.appendChild(track);
+    });
+  }
+
   /* ---------- Dynamic Copyright Year ---------- */
   function initYear() {
     const yearEl = document.querySelector("[data-current-year]");
@@ -340,6 +378,7 @@
     initNewsletter();
     Lightbox.init();
     initFeaturedTriggers();
+    initClientLogos();
     initYear();
   });
 })();

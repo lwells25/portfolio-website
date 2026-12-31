@@ -12,7 +12,7 @@
   const PORTFOLIO_CATEGORIES = {
     all: { id: "all", label: "All Works" },
     "book-covers": { id: "book-covers", label: "Book Covers" },
-    "fantasy-art": { id: "fantasy-art", label: "Fantasy Art" },
+    "client-work": { id: "client-work", label: "Client Work" },
     personal: { id: "personal", label: "Personal" }
   };
 
@@ -98,15 +98,15 @@
         "Wraparound cover design for At Full Draw (Novellas of Miljah, Vol. 1) by Arden Emil — stained-glass iconography framed in forest green and silver."
     },
 
-    /* ---------- Fantasy Art ---------- */
+    /* ---------- Commissions & Personal Reassignments ---------- */
     {
       id: "balrog-2",
       title: "Shadow & Flame (Balrog II)",
       file: "Balrog_2.webp",
-      category: "fantasy-art",
+      category: "personal",
       featured: true,
       featuredLayout: "portrait-top",
-      year: "Fantasy Illustration",
+      year: "Personal Work",
       medium: "Digital Painting",
       description:
         "Darker reimagining of the demonic shadow and flame — volcanic skin, smoldering halo, blade of fire, and a trailing ember whip."
@@ -115,10 +115,10 @@
       id: "aspect-of-the-wild",
       title: "Aspect of the Wild",
       file: "Aspect of the Wild.jpg",
-      category: "fantasy-art",
+      category: "client-work",
       featured: true,
       featuredLayout: "wide",
-      year: "Fantasy Illustration",
+      year: "Commissioned Illustration",
       medium: "Digital Painting",
       description:
         "A twilight druid channels a spectral wolf sigil in the misty reeds while her silent pack emerges from the treeline."
@@ -127,10 +127,10 @@
       id: "werewolf-moonlit",
       title: "Moonlit Stalker",
       file: "Werewolf_Luke Wells_Low Resolution.jpg",
-      category: "fantasy-art",
+      category: "personal",
       featured: true,
       featuredLayout: "portrait-top",
-      year: "Fantasy Illustration",
+      year: "Personal Work",
       medium: "Digital Painting",
       description:
         "Silhouetted against a massive harvest moon and gnarled pines, a lycanthrope pauses on the ridge before the hunt."
@@ -139,10 +139,10 @@
       id: "balrog-1",
       title: "Flame of Udûn (Balrog I)",
       file: "Balrog_1.webp",
-      category: "fantasy-art",
+      category: "personal",
       featured: true,
       featuredLayout: "portrait-top",
-      year: "Fantasy Illustration",
+      year: "Personal Work",
       medium: "Digital Painting",
       description:
         "Earlier high-key exploration of ancient fire and fury, bathed in molten gold, incandescent ash, and sweeping flame."
@@ -151,9 +151,9 @@
       id: "ralenn",
       title: "Ralenn",
       file: "Ralenn.png",
-      category: "fantasy-art",
+      category: "client-work",
       featured: false,
-      year: "Character Illustration",
+      year: "Character Commission",
       medium: "Digital Painting",
       description:
         "Character portrait of Ralenn drawn against a storm-lit alpine horizon, detailed with hammered breastplate heraldry and winged hilt."
@@ -162,9 +162,9 @@
       id: "lirah-and-riidak",
       title: "Lirah and Riidak",
       file: "Lirah and Riidak.PNG",
-      category: "fantasy-art",
+      category: "client-work",
       featured: false,
-      year: "Character Illustration",
+      year: "Character Commission",
       medium: "Digital Painting",
       description:
         "Full-resolution character illustration — placeholder description ready to customize with story notes and project details."
@@ -173,9 +173,9 @@
       id: "malcontent",
       title: "Malcontent",
       file: "Malcontent.PNG",
-      category: "fantasy-art",
+      category: "client-work",
       featured: false,
-      year: "Fantasy Illustration",
+      year: "Commissioned Illustration",
       medium: "Digital Painting",
       description:
         "Deep beneath green-lit waters, a brooding sea-dweller gazes down at a sunken blade resting motionless in the abyss."
@@ -184,9 +184,9 @@
       id: "ebon-and-ivory",
       title: "Ebon and Ivory",
       file: "Ebon and Ivory.PNG",
-      category: "fantasy-art",
+      category: "client-work",
       featured: false,
-      year: "Fantasy Illustration",
+      year: "Commissioned Illustration",
       medium: "Digital Painting",
       description:
         "A pale unicorn treads forward through fog-drenched woodland, framed by hanging charms and a single shaft of canopy light."
@@ -243,8 +243,22 @@
     }
   ];
 
+  /* ---------- Client Logos (Add new filenames here to update all pages) ---------- */
+  const CLIENT_LOGOS = [
+    { name: "Fantasy Flight Games", file: "Logo_Fantasy Flight Games.svg" },
+    { name: "Renegade Game Studios", file: "Logo_Renagade Games.webp" },
+    { name: "Aces Up Gaming", file: "Logo_Aces Up Gaming.png" },
+    { name: "Arden Emil", file: "Logo_Arden Emil.png" },
+    { name: "CGM", file: "Logo_CGM.webp" },
+    { name: "Sands", file: "Logo_Sands.png" }
+  ];
+
   function getImageSrc(file) {
     return "Images/Portfolio/" + encodeURI(file);
+  }
+
+  function getClientLogoSrc(file) {
+    return "Images/Client Logos/" + encodeURI(file);
   }
 
   function getCategoryLabel(categoryId) {
@@ -255,7 +269,9 @@
   window.LWPortfolioData = {
     categories: PORTFOLIO_CATEGORIES,
     items: PORTFOLIO_ITEMS,
+    clientLogos: CLIENT_LOGOS,
     getImageSrc: getImageSrc,
+    getClientLogoSrc: getClientLogoSrc,
     getCategoryLabel: getCategoryLabel
   };
 })(window);

@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio Gallery — Luke Wells Creative</title>
-  <meta name="description" content="Complete illustration gallery by Luke Wells: sci-fi &amp; fantasy book covers, world-building art, character studies, and personal paintings.">
-  <meta property="og:title" content="Portfolio Gallery — Luke Wells Creative">
+  <title>Portfolio Gallery — Luke Wells</title>
+  <meta name="description" content="Selected commercial illustrations, character art, and personal works by Luke Wells.">
+  <meta property="og:title" content="Portfolio Gallery — Luke Wells">
   <meta property="og:description" content="Explore commissioned book covers, fantasy illustrations, and personal works by Luke Wells.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="Images/Branding/favicon.png">
@@ -93,16 +93,23 @@
     <section class="gallery-hero" aria-labelledby="gallery-title">
       <div class="container gallery-hero__inner" data-reveal>
         <div class="gallery-hero__copy">
-          <span class="eyebrow">The Archive</span>
+          <span class="eyebrow">Selected Works</span>
           <h1 class="gallery-hero__title gilt" id="gallery-title">Portfolio Gallery</h1>
           <p class="gallery-hero__lead">
-            Commissioned book covers, full jacket designs, dark-fantasy world-building, and personal paintings — presented at full aspect ratio with zero crop compromises.
+            A curated collection of commercial illustrations, character studies, and personal paintings.
           </p>
         </div>
 
-        <div class="gallery-hero__stats" aria-live="polite">
-          <span class="gallery-hero__count" data-gallery-count>19</span>
-          <span class="gallery-hero__count-label">Plates Shown</span>
+        <div class="gallery-hero__actions">
+          <a class="btn btn-primary" href="index.html#commissions">Commission</a>
+          <a
+            class="btn btn-ghost"
+            href="https://luke-wells-shop.fourthwall.com/collections/art-prints"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Purchase Prints <span aria-hidden="true">&#8599;</span>
+          </a>
         </div>
       </div>
     </section>
@@ -112,22 +119,18 @@
       <div class="container filter-bar__inner">
         <div class="filter-pills" role="group" aria-label="Portfolio categories">
           <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">
-            All <span class="filter-pill__count" data-filter-count></span>
+            All
           </button>
           <button class="filter-pill" type="button" data-filter="book-covers" aria-pressed="false">
-            Book Covers <span class="filter-pill__count" data-filter-count></span>
+            Book Covers
           </button>
-          <button class="filter-pill" type="button" data-filter="fantasy-art" aria-pressed="false">
-            Fantasy Art <span class="filter-pill__count" data-filter-count></span>
+          <button class="filter-pill" type="button" data-filter="client-work" aria-pressed="false">
+            Client Work
           </button>
           <button class="filter-pill" type="button" data-filter="personal" aria-pressed="false">
-            Personal <span class="filter-pill__count" data-filter-count></span>
+            Personal
           </button>
         </div>
-
-        <p class="filter-bar__status" role="status" aria-live="polite" data-filter-status>
-          Showing all works
-        </p>
       </div>
     </section>
 
@@ -142,20 +145,131 @@
       </div>
     </section>
 
+    <!-- 4-Step Process Teaser (Swap placeholder images anytime) -->
+    <section class="process-teaser" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">How a Piece Comes Together</span>
+            <h2 class="section-title gilt" id="process-title">The Process</h2>
+            <p class="section-lead">
+              Every illustration moves through four clear stages, keeping art directors and clients aligned from initial concept to final delivery.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-grid" data-reveal-group>
+          <!-- Step 01: Sketch -->
+          <article class="process-step">
+            <div class="process-step__media">
+              <!-- Replace src with your Sketch stage image -->
+              <img
+                class="process-step__img process-step__img--sketch"
+                src="Images/Portfolio/Cover%20Illustration_Crop.png"
+                alt="Sketch stage placeholder"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="process-step__body">
+              <span class="process-step__num">01 / Sketch</span>
+              <h3 class="process-step__title">Composition &amp; Line</h3>
+              <p class="process-step__desc">Exploring silhouettes, storytelling, and framing through rough thumbnails and refined linework.</p>
+            </div>
+          </article>
+
+          <!-- Step 02: Value -->
+          <article class="process-step">
+            <div class="process-step__media">
+              <!-- Replace src with your Value stage image -->
+              <img
+                class="process-step__img process-step__img--value"
+                src="Images/Portfolio/Cover%20Illustration_Crop.png"
+                alt="Value stage placeholder"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="process-step__body">
+              <span class="process-step__num">02 / Value</span>
+              <h3 class="process-step__title">Light &amp; Shadow</h3>
+              <p class="process-step__desc">Locking in focal hierarchy, atmospheric depth, and dramatic lighting before introducing color.</p>
+            </div>
+          </article>
+
+          <!-- Step 03: Color -->
+          <article class="process-step">
+            <div class="process-step__media">
+              <!-- Replace src with your Color stage image -->
+              <img
+                class="process-step__img process-step__img--color"
+                src="Images/Portfolio/Cover%20Illustration_Crop.png"
+                alt="Color stage placeholder"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="process-step__body">
+              <span class="process-step__num">03 / Color</span>
+              <h3 class="process-step__title">Palette &amp; Mood</h3>
+              <p class="process-step__desc">Establishing temperature, color harmony, and emotional tone across the entire scene.</p>
+            </div>
+          </article>
+
+          <!-- Step 04: Final -->
+          <article class="process-step">
+            <div class="process-step__media">
+              <!-- Replace src with your Final stage image -->
+              <img
+                class="process-step__img"
+                src="Images/Portfolio/Cover%20Illustration_Crop.png"
+                alt="Final rendered illustration"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="process-step__body">
+              <span class="process-step__num">04 / Final</span>
+              <h3 class="process-step__title">Render &amp; Polish</h3>
+              <p class="process-step__desc">Refining textures, materials, and print-ready details for final high-resolution delivery.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Bottom Commission CTA -->
     <section class="gallery-cta" aria-labelledby="gallery-cta-title">
       <div class="container gallery-cta__inner" data-reveal>
         <div class="gallery-cta__copy">
           <span class="eyebrow eyebrow--sage">Available for Select Projects</span>
           <h2 class="gallery-cta__title gilt" id="gallery-cta-title">
-            Commission Your Next Cover or World
+            Commission an Illustration
           </h2>
           <p class="gallery-cta__desc">
-            Taking inquiries for sci-fi &amp; fantasy book covers, game key art, and commercial illustration. Commissions start at $1,000.
+            Available for commercial illustration, editorial projects, and private commissions. Looking to collect a finished piece? High-quality art prints are also available.
           </p>
         </div>
-        <a class="btn btn-primary" href="index.html#commissions">Explore Commissions</a>
+        <div class="gallery-cta__actions">
+          <a class="btn btn-primary" href="index.html#commissions">Inquire About a Commission</a>
+          <a
+            class="btn btn-ghost"
+            href="https://luke-wells-shop.fourthwall.com/collections/art-prints"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Purchase Prints <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
       </div>
+    </section>
+
+    <!-- Selected Clients Logo Marquee (Auto-populated from Scripts/portfolio-data.js) -->
+    <section class="clients-banner" aria-label="Selected clients">
+      <div class="container">
+        <span class="eyebrow clients-banner__eyebrow">Selected Clients</span>
+      </div>
+      <div class="clients-marquee" data-client-logos></div>
     </section>
   </main>
 
