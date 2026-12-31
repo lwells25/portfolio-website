@@ -294,18 +294,32 @@
 
   window.LWLightbox = Lightbox;
 
-  /* ---------- Featured Portfolio Preview Triggers (Homepage) ---------- */
+  /* ---------- Featured Portfolio & Artwork Lightbox Triggers ---------- */
   function initFeaturedTriggers() {
-    const featuredContainer = document.querySelector("[data-featured-grid]");
-    if (!featuredContainer || !window.LWPortfolioData) return;
+    if (!window.LWPortfolioData) return;
 
-    const featuredItems = window.LWPortfolioData.items.filter((item) => item.featured);
-    featuredContainer.querySelectorAll("[data-artwork-id]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const id = button.getAttribute("data-artwork-id");
-        const index = featuredItems.findIndex((item) => item.id === id);
+    const allItems = window.LWPortfolioData.items;
+    const featuredContainer = document.querySelector("[data-featured-grid]");
+
+    if (featuredContainer) {
+      const featuredItems = allItems.filter((item) => item.featured);
+      featuredContainer.querySelectorAll("[data-artwork-id]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const id = button.getAttribute("data-artwork-id");
+          const index = featuredItems.findIndex((item) => item.id === id);
+          if (index !== -1) {
+            Lightbox.open(featuredItems, index);
+          }
+        });
+      });
+    }
+
+    document.querySelectorAll("[data-open-artwork]").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const id = trigger.getAttribute("data-open-artwork");
+        const index = allItems.findIndex((item) => item.id === id);
         if (index !== -1) {
-          Lightbox.open(featuredItems, index);
+          Lightbox.open(allItems, index);
         }
       });
     });

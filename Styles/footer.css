@@ -35,25 +35,36 @@
   gap: 0.95rem;
 }
 
+.footer-brand__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
 .footer-brand__mark {
   height: 54px;
   width: auto;
+  flex-shrink: 0;
 }
 
 .footer-brand__title {
+  display: block;
   font-family: var(--ff-display);
   font-size: 1.15rem;
   font-weight: 600;
   letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.1;
   color: var(--parchment);
 }
 
 .footer-brand__mantra {
-  margin-top: 0.18rem;
+  display: block;
   font-family: var(--ff-display);
   font-size: 0.66rem;
   letter-spacing: 0.22em;
   font-variant-caps: small-caps;
+  line-height: 1.2;
   color: var(--gold);
 }
 

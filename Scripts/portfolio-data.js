@@ -79,7 +79,8 @@
       title: "Heritage of Loss — Hardback Foil Edition",
       file: "Cover Design_Hardback.jpg",
       category: "book-covers",
-      featured: false,
+      featured: true,
+      featuredLayout: "wide",
       year: "Book Cover Design",
       medium: "Graphic & Foil Stamp Design",
       description:
@@ -139,7 +140,8 @@
       title: "Flame of Udûn (Balrog I)",
       file: "Balrog_1.webp",
       category: "fantasy-art",
-      featured: false,
+      featured: true,
+      featuredLayout: "portrait-top",
       year: "Fantasy Illustration",
       medium: "Digital Painting",
       description:
@@ -208,7 +210,8 @@
       title: "Remember We Die",
       file: "luke-wells-remember-we-die.jpg",
       category: "personal",
-      featured: false,
+      featured: true,
+      featuredLayout: "portrait-top",
       year: "Personal Work",
       medium: "Digital Portrait",
       description:
@@ -219,7 +222,8 @@
       title: "Alabrijes",
       file: "LukeWells_Alabrijes.jpg",
       category: "personal",
-      featured: false,
+      featured: true,
+      featuredLayout: "portrait-top",
       year: "Personal Work",
       medium: "Digital Illustration",
       description:
@@ -230,7 +234,8 @@
       title: "Portrait of the Fat Lady",
       file: "Fat Lady Portrait.png",
       category: "personal",
-      featured: false,
+      featured: true,
+      featuredLayout: "portrait-top",
       year: "Personal Tribute",
       medium: "Digital Painting",
       description:
