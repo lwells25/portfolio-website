@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Luke Wells Creative — Design Tokens
+   "Till Death We Do Art"
+   ========================================================================== */
+
+:root {
+  /* Grounds */
+  --ink: #080808;
+  --ink-2: #111111;
+  --charcoal: #1B1B1B;
+  --charcoal-2: #2C2C2C;
+
+  /* Primary Gold */
+  --gold: #D2B567;
+  --gold-lit: #EAD496;
+  --gold-deep: #9E833B;
+
+  /* Signature Sage Accent */
+  --sage: #708D81;
+  --sage-lit: #8FB0A2;
+
+  /* Text */
+  --parchment: #F4F1EA;
+  --text: #DDD8CE;
+  --muted: #9A958C;
+  --faint: #78746D;
+
+  /* Lines & Borders */
+  --rule: rgba(210, 181, 103, .26);
+  --rule-soft: rgba(210, 181, 103, .12);
+  --rule-sage: rgba(112, 141, 129, .28);
+
+  /* Typography */
+  --ff-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --ff-body: "EB Garamond", Georgia, "Times New Roman", serif;
+
+  /* Type Scale */
+  --fs-eyebrow: 0.72rem;
+  --fs-xs: 0.85rem;
+  --fs-sm: 0.95rem;
+  --fs-base: 1.125rem;
+  --fs-lg: 1.3rem;
+  --fs-xl: clamp(1.45rem, 2.2vw, 1.85rem);
+  --fs-2xl: clamp(2rem, 4vw, 3.1rem);
+  --fs-hero: clamp(2.55rem, 5.4vw, 4.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1280px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --nav-height: 82px;
+  --section-pad: clamp(4.5rem, 8.5vw, 7.5rem);
+
+  /* Motion */
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --t-fast: 0.25s var(--ease);
+  --t-med: 0.45s var(--ease);
+  --t-slow: 0.75s var(--ease);
+
+  /* Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+
+  /* Layering */
+  --z-base: 1;
+  --z-header: 100;
+  --z-drawer: 120;
+  --z-grain: 200;
+  --z-lightbox: 300;
+}

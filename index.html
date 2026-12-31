@@ -1,123 +1,523 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!--meta data-->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luke Wells Art</title>
+  <title>Luke Wells Creative — Till Death We Do Art</title>
+  <meta name="description" content="Sci-Fi &amp; Fantasy Illustrator, Book Cover Designer, and Physical World-Builder. Explore original dark-fantasy artwork, YouTube builds, Patreon logs, and commissions.">
+  <meta property="og:title" content="Luke Wells Creative — Till Death We Do Art">
+  <meta property="og:description" content="Sci-Fi &amp; Fantasy Illustrator • Book Cover Designer • Physical World-Builder">
+  <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="Images/Branding/favicon.png">
-  <!--stylesheets-->
-  <link rel="stylesheet" href="Styles/general.css">
-  <link rel="stylesheet" href="Styles/header.css">
-  <link rel="stylesheet" href="Styles/footer.css">
-  <link rel="stylesheet" href="Styles/body.css">
-  <!--fonts - Roboto-->
+
+  <!-- Google Fonts: Cinzel (Display/UI) & EB Garamond (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
-  <!-- I am a change comment -->
-</head>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 
-  <!-- Header -->
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="Styles/tokens.css">
+  <link rel="stylesheet" href="Styles/general.css">
+  <link rel="stylesheet" href="Styles/header.css">
+  <link rel="stylesheet" href="Styles/body.css">
+  <link rel="stylesheet" href="Styles/footer.css">
+</head>
 <body>
-  <header>
-    <div class="header-container">
-      <div class="header-left-container">
-        <img class="header-logo" src="Images/Branding/ArtStation Website Logo.png" alt="">
-        </div>
-      <nav class="header-right-container">
-        <div class="nav-portfolio">Portfolio</div>
-        <div class="nav-process">Process</div>
-        <div class="nav-shop">Shop</div>
-        <div class="nav-contact">Contact</div>
-        <div class="nav-blog">Blog</div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ==================== Sticky Glassmorphic Navigation ==================== -->
+  <header class="site-header" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Luke Wells Creative — Home">
+        <img class="brand__mark signature-mark" src="Images/Branding/Signature.svg" alt="Luke Wells monogram">
+        <span class="brand__text">
+          <span class="brand__name">Luke Wells</span>
+          <span class="brand__tagline">Till Death We Do Art</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link is-active" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="portfolio.html">Portfolio</a>
+        <!-- Placeholder anchor for future builds.html -->
+        <a class="nav-link" href="#builds">Builds</a>
+        <!-- Placeholder external link — update with your Patreon URL -->
+        <a class="nav-link" href="https://www.patreon.com/" target="_blank" rel="noopener noreferrer">
+          Patreon<span class="nav-link__ext" aria-hidden="true">&#8599;</span>
+        </a>
+        <!-- Placeholder anchor for future commissions.html -->
+        <a class="nav-link" href="#commissions">Commissions</a>
+        <!-- Placeholder anchor for future about.html -->
+        <a class="nav-link" href="#about">About</a>
       </nav>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        data-drawer-toggle
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
-  <!-- Body Content -->
-  <main>
-    <!-- About/Portfolio -->
-    <section class="section-1-container">
-      <!--About-->
-      <div class="left-column">
-        <div class="row-b1">
-          <div class="profile-picture-container">
-            <img class="profile-picture" src="Images/Branding/Profile Picture_SquareCrop.jpg" alt="headshot photo of Luke Wells">
-            <img class="profile-picture-hover" src="Images/Branding/Signature_Gold_small3.jpg" alt="image logo">
-          </div>  
+  <!-- Mobile Navigation Drawer -->
+  <div class="nav-drawer" id="mobile-drawer" aria-hidden="true" data-drawer>
+    <div class="nav-drawer__backdrop" data-drawer-close></div>
+    <div class="nav-drawer__panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div>
+        <div class="nav-drawer__head">
+          <span class="brand__tagline">Navigation</span>
+          <button class="nav-drawer__close" type="button" aria-label="Close navigation menu" data-drawer-close>&times;</button>
         </div>
-          <h2 class="name">Luke Wells</h2>
-          <p class="bio">Hey, it's me, Luke. I'm an illustrator whose passion lies in bringing stories to life through captivating visuals. With a background in game development and a commitment to lifelong learning, I continually refine my craft to deliver engaging and impactful artwork. Drawing from a myriad of sources, I employ a range of techniques to craft each piece, with the aim of evoking emotion and sparking imagination in those who view my work. 
-           <br> <br>My passion lies in crafting illustrations that transport you to extraordinary realms, blurring the lines between reality and imagination. With each artwork, I aim to weave a tapestry of fantastic realism, inviting you to escape into enchanting worlds and believe in the extraordinary.
-           <br><br><strong class="mantra-bio">- "Till Death We Do Art"</strong></p>
+        <ul class="nav-drawer__list">
+          <li><a class="nav-drawer__link is-active" href="index.html">Home</a></li>
+          <li><a class="nav-drawer__link" href="portfolio.html">Portfolio</a></li>
+          <li><a class="nav-drawer__link" href="#builds">Builds</a></li>
+          <li><a class="nav-drawer__link" href="https://www.patreon.com/" target="_blank" rel="noopener noreferrer">Patreon <span aria-hidden="true">&#8599;</span></a></li>
+          <li><a class="nav-drawer__link" href="#commissions">Commissions</a></li>
+          <li><a class="nav-drawer__link" href="#about">About</a></li>
+        </ul>
+      </div>
+      <p class="nav-drawer__footer">&ldquo;Till Death We Do Art&rdquo;</p>
+    </div>
+  </div>
 
-        <div class="bio-button-container">
-          <button class="button-portfolio">Portfolio</button>
-          <button class="button-resume">Resume</button>
+  <!-- ==================== Main Content ==================== -->
+  <main id="main">
+    <!-- 1. Full-Viewport Cinematic Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          class="hero__bg-img"
+          src="Images/Portfolio/Cover%20Illustration_Crop.png"
+          alt=""
+          loading="eager"
+          decoding="async"
+        >
+      </div>
+      <div class="hero__vignette" aria-hidden="true"></div>
+      <div class="hero__shaft" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow">Till Death We Do Art</span>
+          <h1 class="hero__title gilt">Luke Wells Creative</h1>
+          <p class="hero__role">
+            Sci-Fi &amp; Fantasy Illustrator
+            <span class="hero__role-sep" aria-hidden="true">&bull;</span>
+            Book Cover Designer
+            <span class="hero__role-sep" aria-hidden="true">&bull;</span>
+            Physical World-Builder
+          </p>
+          <p class="hero__summary">
+            Forging evocative fantasy worlds across canvas and craft — from commissioned book covers and dark character studies to turning everyday objects into heirloom artifacts.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn-primary" href="portfolio.html">Explore Portfolio</a>
+            <a
+              class="btn btn-ghost"
+              href="https://www.youtube.com/@lukewellsart"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Watch Builds <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__portrait-col" aria-label="Portrait of Luke Wells">
+          <div class="hero__portrait-aura" aria-hidden="true"></div>
+          <div class="hero__portrait-wrap">
+            <img
+              class="hero__portrait"
+              src="Images/Branding/Profile%20Picture_SquareCrop.jpg"
+              alt="Studio portrait of Luke Wells against a dark backdrop"
+              loading="eager"
+              decoding="async"
+            >
+          </div>
         </div>
       </div>
-      <!--Portfolio-->
-        <div class="right-column">
-          <div class="row-1">
-           <img class="image-1" src="Images/Portfolio/luke-wells-remember-we-die.jpg" alt="Fantasy portrait illustration by Luke Wells">
+
+      <a class="scroll-cue" href="#dispatch" aria-label="Scroll to studio dispatch">
+        <span>Scroll</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. Newsletter + Freebie Strip -->
+    <section class="dispatch" id="dispatch" aria-labelledby="dispatch-heading">
+      <div class="container dispatch__inner" data-reveal>
+        <div>
+          <span class="eyebrow eyebrow--sage dispatch__eyebrow">Studio Dispatch</span>
+          <h2 class="dispatch__title" id="dispatch-heading">
+            Claim a Free High-Res Fantasy Wallpaper Pack
+          </h2>
+          <p class="dispatch__desc">
+            Join the letter for studio dispatches, new artifact build logs, early print drops, and a curated pack of desktop &amp; mobile fantasy wallpapers.
+          </p>
+        </div>
+
+        <!-- Front-end UI only: ready to connect to MailerLite / ConvertKit / Buttondown -->
+        <form class="dispatch__form" action="#" method="post" novalidate data-newsletter-form>
+          <label class="sr-only" for="dispatch-email">Email address</label>
+          <div class="dispatch__row">
+            <input
+              class="dispatch__input"
+              id="dispatch-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@realm.com"
+              required
+            >
+            <button class="btn btn-primary" type="submit">Join &amp; Claim</button>
           </div>
+          <p class="dispatch__note">No spam — just art, builds, and the occasional dragon.</p>
+          <p class="dispatch__status" role="status" aria-live="polite" data-newsletter-status></p>
+        </form>
+      </div>
+    </section>
 
-          <div class="row-2">
-            <div class="portfolio-image">
-              <img src="Images/Portfolio/luke-wells-remember-we-die.jpg" alt="Fantasy portrait illustration by Luke Wells">
+    <!-- 3. Featured Portfolio Preview -->
+    <section class="section featured" id="portfolio-preview" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Selected Plates</span>
+            <h2 class="section-title gilt" id="featured-heading">Featured Portfolio</h2>
+            <p class="section-lead">
+              A curated glimpse into commissioned book art, creature paintings, and dark-fantasy portraiture. Click any plate to inspect it full-screen.
+            </p>
+          </div>
+          <a class="arrow-link" href="portfolio.html">
+            View Full Gallery <span class="arrow-link__arrow" aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
 
-            </div>
-            <div class="portfolio-image">
-              <img src="Images/Portfolio/LukeWells_Alabrijes.jpg" alt="Fantasy day of the dead illustration by Luke Wells">
+        <div class="featured__grid" data-featured-grid data-reveal-group>
+          <button
+            class="plate plate--portrait-top"
+            type="button"
+            data-artwork-id="heritage-of-loss-promo-textless"
+            aria-label="Inspect Heritage of Loss — Key Art"
+          >
+            <span class="plate__frame">
+              <img
+                class="plate__img"
+                src="Images/Portfolio/Promotional_No%20Title.png"
+                alt="Heritage of Loss ensemble key art by Luke Wells"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="plate__overlay">
+                <span class="plate__cat">Book Covers</span>
+                <span class="plate__title">Heritage of Loss — Key Art</span>
+                <span class="plate__hint">Inspect Full Resolution</span>
+              </span>
+            </span>
+          </button>
 
-            </div>
-            <div class="portfolio-image">
-              <img src="Images/Portfolio/Pale Priestess_Artstation.png" alt="Fantasy portrait illustration by Luke Wells">
+          <button
+            class="plate plate--portrait-top"
+            type="button"
+            data-artwork-id="balrog-2"
+            aria-label="Inspect Shadow and Flame (Balrog II)"
+          >
+            <span class="plate__frame">
+              <img
+                class="plate__img"
+                src="Images/Portfolio/Balrog_2.webp"
+                alt="Shadow and Flame demonic Balrog painting by Luke Wells"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="plate__overlay">
+                <span class="plate__cat">Fantasy Art</span>
+                <span class="plate__title">Shadow &amp; Flame (Balrog II)</span>
+                <span class="plate__hint">Inspect Full Resolution</span>
+              </span>
+            </span>
+          </button>
 
-            </div>
-            <div class="portfolio-image">
-              <img src="Images/Portfolio/Werewolf_Luke Wells_Low Resolution.jpg" alt="">
+          <button
+            class="plate plate--portrait-top"
+            type="button"
+            data-artwork-id="pale-priestess"
+            aria-label="Inspect Pale Priestess"
+          >
+            <span class="plate__frame">
+              <img
+                class="plate__img"
+                src="Images/Portfolio/Pale%20Priestess_Artstation.png"
+                alt="Pale Priestess fantasy portrait illustration by Luke Wells"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="plate__overlay">
+                <span class="plate__cat">Personal</span>
+                <span class="plate__title">Pale Priestess</span>
+                <span class="plate__hint">Inspect Full Resolution</span>
+              </span>
+            </span>
+          </button>
 
-            </div>
-            <div class="portfolio-image">
-              <img src="Images/Portfolio/Aspect of the Wild.jpg" alt="">
+          <button
+            class="plate plate--wide"
+            type="button"
+            data-artwork-id="aspect-of-the-wild"
+            aria-label="Inspect Aspect of the Wild"
+          >
+            <span class="plate__frame">
+              <img
+                class="plate__img"
+                src="Images/Portfolio/Aspect%20of%20the%20Wild.jpg"
+                alt="Aspect of the Wild fantasy illustration by Luke Wells"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="plate__overlay">
+                <span class="plate__cat">Fantasy Art</span>
+                <span class="plate__title">Aspect of the Wild</span>
+                <span class="plate__hint">Inspect Full Resolution</span>
+              </span>
+            </span>
+          </button>
 
-            </div>
+          <button
+            class="plate plate--portrait-top"
+            type="button"
+            data-artwork-id="werewolf-moonlit"
+            aria-label="Inspect Moonlit Stalker"
+          >
+            <span class="plate__frame">
+              <img
+                class="plate__img"
+                src="Images/Portfolio/Werewolf_Luke%20Wells_Low%20Resolution.jpg"
+                alt="Werewolf silhouetted before a full moon by Luke Wells"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="plate__overlay">
+                <span class="plate__cat">Fantasy Art</span>
+                <span class="plate__title">Moonlit Stalker</span>
+                <span class="plate__hint">Inspect Full Resolution</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <div class="featured__foot" data-reveal>
+          <a class="btn btn-ghost" href="portfolio.html">Browse All 19 Works</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- 4. The Creator Hub (3 Glowing Gateway Cards) -->
+    <section class="section hub" id="creator-hub" aria-labelledby="hub-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Beyond the Canvas</span>
+            <h2 class="section-title gilt" id="hub-heading">The Creator Hub</h2>
+            <p class="section-lead">
+              Step inside the workshop — watch physical artifacts come to life, join the inner circle for behind-the-scenes logs, or commission your next cover.
+            </p>
           </div>
         </div>
-    </section>
-    
-    <!--Blog Posts-->
 
-    <section class="section-2-container">
-      <H2>Thoughts</H2>
-    </section>
+        <div class="gateway-grid" data-reveal-group>
+          <!-- Gateway 01: YouTube Builds -->
+          <a
+            class="gateway"
+            id="builds"
+            href="https://www.youtube.com/@lukewellsart"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div>
+              <span class="gateway__index">01 / YouTube Builds</span>
+              <h3 class="gateway__title">Everyday Objects Into Fantasy Artifacts</h3>
+              <p class="gateway__desc">
+                Long-form studio builds, weathering studies, sculpting, and painting breakdowns on YouTube — bringing imagined relics into the physical world.
+              </p>
+              <span class="gateway__note">@lukewellsart</span>
+            </div>
+            <span class="gateway__cta">Watch on YouTube <span aria-hidden="true">&#8599;</span></span>
+          </a>
 
-    <!--Most Recent YouTube Video-->
-    
-    <section class="section-3-container">
-      <H2>Recent Video</H2>
+          <!-- Gateway 02: Patreon Community -->
+          <a
+            class="gateway gateway--sage"
+            id="patreon"
+            href="https://www.patreon.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div>
+              <span class="gateway__index">02 / Patreon Community</span>
+              <h3 class="gateway__title">Inner Circle &amp; Build Logs</h3>
+              <p class="gateway__desc">
+                Behind-the-scenes build logs, raw process sketches, high-resolution downloads, and early access to upcoming videos and original works.
+              </p>
+              <span class="gateway__note">Monthly Studio Access</span>
+            </div>
+            <span class="gateway__cta">Join the Guild <span aria-hidden="true">&#8599;</span></span>
+          </a>
+
+          <!-- Gateway 03: Commissions -->
+          <a class="gateway" id="commissions" href="portfolio.html?category=book-covers">
+            <div>
+              <span class="gateway__index">03 / Commissions</span>
+              <h3 class="gateway__title">Book Covers &amp; Commercial Art</h3>
+              <p class="gateway__desc">
+                Custom sci-fi &amp; fantasy book covers, full jacket typography, game art, and commercial illustration built to command the shelf.
+              </p>
+              <span class="gateway__note">Starting at $1,000</span>
+            </div>
+            <span class="gateway__cta">View Cover Work <span aria-hidden="true">&#8594;</span></span>
+          </a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <!-- Footer -->
-    <footer>
-    <div class="footer-container">
-      <div class="footer-left-container">&#169; Luke Wells</div>
-      <div class="footer-middle-container">
-        <!-- currently empty -->
+  <!-- ==================== Shared Footer ==================== -->
+  <footer class="site-footer" id="about" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-brand__lockup" href="index.html" aria-label="Luke Wells Creative">
+            <img class="footer-brand__mark signature-mark" src="Images/Branding/Signature.svg" alt="Luke Wells monogram">
+            <span>
+              <span class="footer-brand__title">Luke Wells Creative</span>
+              <span class="footer-brand__mantra">Till Death We Do Art</span>
+            </span>
+          </a>
+          <p class="footer-brand__bio">
+            With a background in game development and a lifelong devotion to fantastic realism, Luke Wells crafts book covers, dark-fantasy illustrations, and physical artifacts designed to transport you to extraordinary realms.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-list">
+            <li><a class="footer-link" href="index.html">Home</a></li>
+            <li><a class="footer-link" href="portfolio.html">Portfolio Gallery</a></li>
+            <li><a class="footer-link" href="portfolio.html?category=book-covers">Book Covers</a></li>
+            <li><a class="footer-link" href="#builds">YouTube Builds</a></li>
+            <li><a class="footer-link" href="#commissions">Commissions</a></li>
+            <li><a class="footer-link" href="#dispatch">Free Wallpaper Pack</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Elsewhere</h2>
+          <ul class="footer-list">
+            <li>
+              <a class="footer-link" href="https://www.youtube.com/@lukewellsart" target="_blank" rel="noopener noreferrer">
+                <svg class="footer-link__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                </svg>
+                <span>YouTube</span>
+                <span class="footer-link__handle">@lukewellsart</span>
+              </a>
+            </li>
+            <li>
+              <!-- Placeholder URL — replace with your Patreon page -->
+              <a class="footer-link" href="https://www.patreon.com/" target="_blank" rel="noopener noreferrer">
+                <svg class="footer-link__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14.8 2.4c-3.9 0-7.1 3.2-7.1 7.1s3.2 7.1 7.1 7.1 7.1-3.2 7.1-7.1-3.2-7.1-7.1-7.1zM2.1 2.4h3.5v19.2H2.1z"/>
+                </svg>
+                <span>Patreon</span>
+              </a>
+            </li>
+            <li>
+              <!-- Placeholder URL — replace with your Gumroad storefront -->
+              <a class="footer-link" href="https://gumroad.com/" target="_blank" rel="noopener noreferrer">
+                <svg class="footer-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M16 12h-4v4"/>
+                  <path d="M15.6 9.1A5 5 0 1 0 16 12"/>
+                </svg>
+                <span>Gumroad</span>
+              </a>
+            </li>
+            <li>
+              <!-- Placeholder URL — replace with your Instagram profile -->
+              <a class="footer-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                <svg class="footer-link__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <!-- Placeholder URL — replace with your LinkedIn profile -->
+              <a class="footer-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <svg class="footer-link__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1a3.8 3.8 0 0 1 3.4-1.9c3.6 0 4.2 2.4 4.2 5.4v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.5V9h3.6v11.4z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
-      <div class="footer-right-container">
-        <div class="icon-youtube">
-          <img src="Images/Icons/social-icon-youtube.webp" alt=""></div>
-        <div class="icon-linkedin">
-          <img src="Images/Icons/social-icon-linkedin.webp" alt=""></div>
-        <div class="icon-artstation">
-          <img src="Images/Icons/social-icon-artstation.png" alt=""></div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Luke Wells Creative. All artwork reserved.</p>
+        <span class="footer-bottom__mantra">Till Death We Do Art</span>
       </div>
     </div>
   </footer>
+
+  <!-- ==================== Shared Lightbox Modal ==================== -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" data-lightbox>
+    <div class="lightbox__backdrop" data-lightbox-backdrop></div>
+    <div class="lightbox__dialog">
+      <button class="lightbox__close" type="button" aria-label="Close artwork viewer" data-lightbox-close>&times;</button>
+
+      <div class="lightbox__stage">
+        <div class="lightbox__spinner" aria-hidden="true" data-lightbox-spinner></div>
+        <img class="lightbox__image" src="" alt="" data-lightbox-img>
+      </div>
+
+      <aside class="lightbox__info">
+        <div>
+          <div class="lightbox__top">
+            <span class="badge" data-lightbox-category>Category</span>
+            <span class="lightbox__counter" data-lightbox-counter>1 / 1</span>
+          </div>
+          <h2 class="lightbox__title" id="lightbox-title" data-lightbox-title>Artwork Title</h2>
+          <p class="lightbox__meta" data-lightbox-meta></p>
+          <p class="lightbox__desc" data-lightbox-desc></p>
+        </div>
+
+        <div class="lightbox__controls">
+          <button class="lightbox__nav-btn" type="button" aria-label="Previous artwork" data-lightbox-prev>
+            <span aria-hidden="true">&#8592;</span> Prev
+          </button>
+          <button class="lightbox__nav-btn" type="button" aria-label="Next artwork" data-lightbox-next>
+            Next <span aria-hidden="true">&#8594;</span>
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="Scripts/portfolio-data.js" defer></script>
+  <script src="Scripts/script.js" defer></script>
 </body>
 </html>
-<!-- This is an HTML comment -->

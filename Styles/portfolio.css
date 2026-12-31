@@ -1,0 +1,238 @@
+/* ==========================================================================
+   Luke Wells Creative — Portfolio Gallery Page
+   ArtStation replacement with instant filtering & natural-ratio matted grid
+   ========================================================================== */
+
+.gallery-hero {
+  position: relative;
+  padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 5rem));
+  padding-bottom: clamp(2.5rem, 4vw, 3.5rem);
+  background:
+    radial-gradient(ellipse 68% 70% at 20% 25%, rgba(210, 181, 103, 0.08), transparent 60%),
+    radial-gradient(ellipse 65% 65% at 85% 40%, rgba(112, 141, 129, 0.09), transparent 62%),
+    var(--ink);
+  overflow: hidden;
+}
+
+.gallery-hero__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.75rem 3rem;
+}
+
+.gallery-hero__copy {
+  max-width: 680px;
+}
+
+.gallery-hero__title {
+  font-size: clamp(2.25rem, 4.8vw, 3.85rem);
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.gallery-hero__lead {
+  margin-top: 1rem;
+  font-size: clamp(1.08rem, 1.5vw, 1.24rem);
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.gallery-hero__stats {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.85rem 1.25rem;
+  border: 1px solid var(--rule-soft);
+  background: rgba(17, 17, 17, 0.6);
+  border-radius: var(--radius-xs);
+}
+
+.gallery-hero__count {
+  font-family: var(--ff-display);
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--gold-lit);
+  line-height: 1;
+}
+
+.gallery-hero__count-label {
+  font-family: var(--ff-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- Instant Filter Bar ---------- */
+.filter-bar {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 40;
+  background: rgba(11, 11, 11, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--rule-soft);
+  border-bottom: 1px solid var(--rule-soft);
+  padding-block: 1rem;
+}
+
+.filter-bar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.filter-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.56rem 1.2rem;
+  font-family: var(--ff-display);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--radius-pill);
+  transition: color var(--t-fast), border-color var(--t-fast), background-color var(--t-fast), box-shadow var(--t-fast);
+}
+
+.filter-pill:hover,
+.filter-pill:focus-visible {
+  color: var(--gold-lit);
+  border-color: var(--rule);
+  background: rgba(210, 181, 103, 0.06);
+}
+
+.filter-pill.is-active {
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--gold-lit) 0%, var(--gold) 100%);
+  border-color: var(--gold);
+  box-shadow: 0 6px 20px rgba(210, 181, 103, 0.22);
+}
+
+.filter-pill__count {
+  font-size: 0.66rem;
+  opacity: 0.78;
+}
+
+.filter-bar__status {
+  font-family: var(--ff-body);
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--muted);
+}
+
+/* ---------- Matted Masonry Gallery Grid ---------- */
+.gallery-section {
+  padding-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  padding-bottom: clamp(4.5rem, 8vw, 6.5rem);
+  background: var(--ink);
+}
+
+/* Multi-column masonry preserves every painting & book jacket's native ratio */
+.gallery-grid {
+  column-count: 3;
+  column-gap: clamp(1.1rem, 2vw, 1.65rem);
+}
+
+.gallery-item {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin-bottom: clamp(1.1rem, 2vw, 1.65rem);
+  animation: gallery-fade-in 0.45s var(--ease) both;
+}
+
+@keyframes gallery-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gallery-grid .plate__img {
+  height: auto;
+  display: block;
+}
+
+.gallery-empty {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  border: 1px solid var(--rule-soft);
+  background: var(--ink-2);
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ---------- Bottom Commission Callout ---------- */
+.gallery-cta {
+  padding-block: clamp(3.5rem, 6vw, 5rem);
+  background:
+    radial-gradient(ellipse 65% 90% at 50% 50%, rgba(210, 181, 103, 0.07), transparent 68%),
+    var(--charcoal);
+  border-top: 1px solid var(--rule-soft);
+}
+
+.gallery-cta__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.75rem 3rem;
+}
+
+.gallery-cta__copy {
+  max-width: 600px;
+}
+
+.gallery-cta__title {
+  font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+  letter-spacing: 0.07em;
+}
+
+.gallery-cta__desc {
+  margin-top: 0.7rem;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+/* Responsive Columns */
+@media (max-width: 1024px) {
+  .gallery-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 620px) {
+  .gallery-grid {
+    column-count: 1;
+  }
+
+  .filter-bar {
+    position: static;
+  }
+
+  .filter-pill {
+    padding: 0.48rem 0.95rem;
+    font-size: 0.68rem;
+  }
+}
